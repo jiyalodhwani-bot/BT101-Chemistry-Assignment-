@@ -1,0 +1,24 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    float peak;
+
+    cout << "Enter IR peak value: ";
+    cin >> peak;
+
+    if (peak == 1700)
+        cout << "Functional Group: C=O";
+
+    else if (peak >= 3200 && peak <= 3600)
+        cout << "Functional Group: O-H";
+
+    else if (peak >= 2850 && peak <= 3000)
+        cout << "Functional Group: C-H";
+
+    else
+        cout << "No matching group found";
+
+    return 0;
+}
