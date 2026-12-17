@@ -1,0 +1,73 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main()
+{
+    string name;
+
+    cout << "Enter polymer name: ";
+    getline(cin, name);
+
+    if (name == "PVC" || name == "pvc")
+    {
+        cout << "Thermoplastic";
+        cout << "\nMonomer: Vinyl Chloride";
+        cout << "\nProperties: Strong and chemical resistant";
+        cout << "\nUses: Pipes and cables";
+    }
+    else if (name == "PMMA" || name == "pmma")
+    {
+        cout << "Thermoplastic";
+        cout << "\nMonomer: Methyl Methacrylate";
+        cout << "\nProperties: Transparent and lightweight";
+        cout << "\nUses: Lenses and screens";
+    }
+    else if (name == "Teflon" || name == "teflon")
+    {
+        cout << "Thermoplastic";
+        cout << "\nMonomer: Tetrafluoroethylene";
+        cout << "\nProperties: Non-stick and heat resistant";
+        cout << "\nUses: Non-stick cookware";
+    }
+    else if (name == "Nylon-6" || name == "Nylon-66")
+    {
+        cout << "Thermoplastic";
+        cout << "\nMonomer: Nylon forming monomers";
+        cout << "\nProperties: Strong and durable";
+        cout << "\nUses: Fibres and textiles";
+    }
+    else if (name == "Polyester" || name == "polyester")
+    {
+        cout << "Thermoplastic";
+        cout << "\nMonomer: Diol and Dicarboxylic acid";
+        cout << "\nProperties: Strong and wrinkle resistant";
+        cout << "\nUses: Clothes and bottles";
+    }
+    else if (name == "Phenol-formaldehyde resin")
+    {
+        cout << "Thermosetting";
+        cout << "\nMonomers: Phenol and Formaldehyde";
+        cout << "\nProperties: Hard and heat resistant";
+        cout << "\nUses: Electrical switches";
+    }
+    else if (name == "Urea-formaldehyde resin")
+    {
+        cout << "Thermosetting";
+        cout << "\nMonomers: Urea and Formaldehyde";
+        cout << "\nProperties: Hard and rigid";
+        cout << "\nUses: Adhesives";
+    }
+    else if (name == "Buna-N" || name == "Buna-S")
+    {
+        cout << "Elastomer";
+        cout << "\nProperties: Flexible and elastic";
+        cout << "\nUses: Rubber products and tyres";
+    }
+    else
+    {
+        cout << "Polymer not found";
+    }
+
+    return 0;
+}
