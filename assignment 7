@@ -1,0 +1,28 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    float A, e, l, c;
+
+    cout << "Enter Absorbance: ";
+    cin >> A;
+
+    cout << "Enter Molar Absorptivity: ";
+    cin >> e;
+
+    cout << "Enter Path Length: ";
+    cin >> l;
+
+    if (e <= 0 || l <= 0)
+    {
+        cout << "Invalid Input";
+        return 0;
+    }
+
+    c = A / (e * l);
+
+    cout << "Concentration = " << c;
+
+    return 0;
+}
