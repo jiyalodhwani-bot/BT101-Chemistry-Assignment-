@@ -1,0 +1,24 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    float wavelength, frequency, wavenumber;
+
+    cout << "Enter wavelength in micrometre: ";
+    cin >> wavelength;
+
+    if (wavelength <= 0)
+    {
+        cout << "Invalid wavelength";
+        return 0;
+    }
+
+    frequency = 3e14 / wavelength;
+    wavenumber = 10000 / wavelength;
+
+    cout << "Frequency = " << frequency << " Hz";
+    cout << "\nWavenumber = " << wavenumber << " cm-1";
+
+    return 0;
+}
