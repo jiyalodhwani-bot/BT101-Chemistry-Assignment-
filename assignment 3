@@ -1,0 +1,67 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    float v40, v100, L, H, VI;
+    float flash, fire, cloud, pour;
+    float vi1, vi2;
+
+    cout << "Enter viscosity at 40C: ";
+    cin >> v40;
+
+    cout << "Enter viscosity at 100C: ";
+    cin >> v100;
+
+    if (v40 <= 0 || v100 <= 0)
+    {
+        cout << "Invalid viscosity";
+        return 0;
+    }
+
+    cout << "Enter L and H from standard table: ";
+    cin >> L >> H;
+
+    cout << "Viscosity Ratio = " << v40 / v100;
+
+    if (L != H)
+    {
+        VI = ((L - v40) / (L - H)) * 100;
+        cout << "\nViscosity Index = " << VI;
+    }
+
+    cout << "\nEnter Flash Point: ";
+    cin >> flash;
+
+    cout << "Enter Fire Point: ";
+    cin >> fire;
+
+    if (fire > flash)
+        cout << "Fire point is higher than flash point";
+    else
+        cout << "Check the entered values";
+
+    cout << "\nEnter Cloud Point: ";
+    cin >> cloud;
+
+    cout << "Enter Pour Point: ";
+    cin >> pour;
+
+    cout << "\nCloud Point = " << cloud;
+    cout << "\nPour Point = " << pour;
+
+    cout << "\nEnter VI of Lubricant 1: ";
+    cin >> vi1;
+
+    cout << "Enter VI of Lubricant 2: ";
+    cin >> vi2;
+
+    if (vi1 > vi2)
+        cout << "Lubricant 1 has higher VI";
+    else if (vi2 > vi1)
+        cout << "Lubricant 2 has higher VI";
+    else
+        cout << "Both have equal VI";
+
+    return 0;
+}
