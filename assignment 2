@@ -1,0 +1,64 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int choice;
+    float V, Ca, Mg, Lime, Soda;
+
+    cout << "1. Chemical Calculation";
+    cout << "\n2. Lime-Soda Process";
+    cout << "\n3. Zeolite Process";
+    cout << "\n4. Ion Exchange Process";
+
+    cout << "\nEnter choice: ";
+    cin >> choice;
+
+    if (choice == 1)
+    {
+        cout << "Enter water volume in litres: ";
+        cin >> V;
+
+        cout << "Enter Calcium hardness (mg/L as CaCO3): ";
+        cin >> Ca;
+
+        cout << "Enter Magnesium hardness (mg/L as CaCO3): ";
+        cin >> Mg;
+
+        if (V <= 0 || Ca < 0 || Mg < 0)
+        {
+            cout << "Invalid input";
+            return 0;
+        }
+
+        Lime = 0.74 * (Ca + 2 * Mg) * V / 1000;
+        Soda = 1.06 * (Ca + Mg) * V / 1000;
+
+        cout << "Lime required = " << Lime << " kg";
+        cout << "\nSoda required = " << Soda << " kg";
+    }
+    else if (choice == 2)
+    {
+        cout << "Lime-Soda Process";
+        cout << "\nUses lime and soda to remove hardness.";
+        cout << "\nAdvantage: Suitable for large scale treatment.";
+    }
+    else if (choice == 3)
+    {
+        cout << "Zeolite Process";
+        cout << "\nUses sodium zeolite to remove hardness.";
+        cout << "\nAdvantage: Easy and fast process.";
+    }
+    else if (choice == 4)
+    {
+        cout << "Ion Exchange Process";
+        cout << "\nUses ion exchange resins.";
+        cout << "\nAdvantage: Produces highly pure water.";
+    }
+    else
+    {
+        cout << "Invalid choice";
+    }
+
+    return 0;
+}
