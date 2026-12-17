@@ -1,0 +1,49 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    float V, M, S, H, T, P;
+
+    cout << "Enter EDTA volume: ";
+    cin >> V;
+
+    cout << "Enter EDTA molarity: ";
+    cin >> M;
+
+    cout << "Enter water sample volume: ";
+    cin >> S;
+
+    if (S <= 0 || V < 0 || M < 0)
+    {
+        cout << "Invalid input";
+        return 0;
+    }
+
+    H = (V * M * 100000) / S;
+
+    cout << "Total Hardness = " << H << " mg/L";
+
+    cout << "\nEnter Temporary Hardness: ";
+    cin >> T;
+
+    cout << "Enter Permanent Hardness: ";
+    cin >> P;
+
+    if (T + P > 0 && T >= 0 && P >= 0)
+    {
+        cout << "\nTemporary = " << T * 100 / (T + P) << "%";
+        cout << "\nPermanent = " << P * 100 / (T + P) << "%";
+    }
+
+    if (H < 60)
+        cout << "\nSoft Water";
+    else if (H < 120)
+        cout << "\nModerately Hard Water";
+    else if (H < 180)
+        cout << "\nHard Water";
+    else
+        cout << "\nVery Hard Water";
+
+    return 0;
+}
